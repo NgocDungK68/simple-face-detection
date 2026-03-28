@@ -62,8 +62,8 @@ pip install torch torchvision facenet-pytorch opencv-python numpy pillow
 ```
 faces/
     Dung/
-    Mom/
-    Dad/
+    Minh/
+    Tuan/
 ```
 
 5. Run the app:
@@ -73,7 +73,7 @@ python face_detection.py
 
 6. Press q or ESC to exit webcam.
 
-# Requirements
+## Requirements
 - Python 3.8+
 - torch
 - torchvision
@@ -82,7 +82,7 @@ python face_detection.py
 - pillow
 - numpy
 
-# Tips
+## Tips
 - Use clear images of faces from multiple angles
 - Use proper lighting
 - Adjust SIMILARITY_THRESHOLD in main.py if recognition is too strict
